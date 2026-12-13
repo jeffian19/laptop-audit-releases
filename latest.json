@@ -1,0 +1,6 @@
+{
+  "version": "2.24.0",
+  "file": "LaptopAudit-Setup-v2.24.0.exe",
+  "sha256": "8bcd332995a3a66d292206aeb0bad9e90779db3715a5d1aa56ec564e55bfed0d",
+  "notes": "Cek update otomatis, dan hosts standar kini ikut diperbarui setiap kali setup dipasang."
+}
