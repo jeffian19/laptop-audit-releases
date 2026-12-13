@@ -1,6 +1,6 @@
 {
-  "version": "2.24.0",
-  "file": "LaptopAudit-Setup-v2.24.0.exe",
-  "sha256": "8bcd332995a3a66d292206aeb0bad9e90779db3715a5d1aa56ec564e55bfed0d",
-  "notes": "Cek update otomatis, dan hosts standar kini ikut diperbarui setiap kali setup dipasang."
+  "version": "2.25.0",
+  "file": "LaptopAudit-Setup-v2.25.0.exe",
+  "sha256": "ad10ef9051fbc1e440812f2f537c4c44d9d2b71de58bc37bd90a8df20c5d01dd",
+  "notes": "Backup password browser dihapus. Tombol Hapus di browser membuka pengelola password bawaan browser, dan folder backup lama ikut dibersihkan."
 }
